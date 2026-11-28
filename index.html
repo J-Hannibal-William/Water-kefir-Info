@@ -315,9 +315,9 @@ html{scrollbar-width:none;-ms-overflow-style:none}
   <div id="rs" style="margin-top:12px"></div>
   <div class="warn dis" id="dis"><span class="dic"><svg viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.4v.1"/></svg></span><div><span class="k">ಮೊದಲಿಗೆ ರುಚಿ ಸ್ವಲ್ಪ ವಿಚಿತ್ರ ಅನ್ಸಬಹುದು ಆದ್ರೆ ನಿಮ್ ದೇಹಕ್ಕೆ ಇದು ಬೇಕು.</span>
     <span class="e" style="display:block;margin-top:4px">It may taste a bit weird at first but your body needs it.</span></div></div>
-  <button class="btn" id="mk">ಕಾರ್ಡ್ ತಗೊಂಡು ವೇಟರ್‌ಗೆ ತೋರಿಸಿ<small>Get the card, show it to the waiter</small></button>
+  <buttonn class="" id="mk"></button>
   
-  <button class="back" id="rt">ಮತ್ತೆ ಟ್ರೈ ಮಾಡಿ · Retake</button>
+  <buttonn class="bacsk" id="rt"</button>
 </section>
 
 
@@ -328,8 +328,6 @@ html{scrollbar-width:none;-ms-overflow-style:none}
     <div class="eb">Water Kefir</div>
     <div class="orn"><i></i><b></b><i></i></div>
     <div class="mid">
-      <div class="kk">ನಂಗೆ ಆ ಒಳ್ಳೇ ಗಟ್<br>ಎನರ್ಜಿ ಡ್ರಿಂಕ್ ಕೊಡಿ!</div>
-      <div class="tg">Gimme that good<br>gut energy drink!</div>
     </div>
     <div class="orn"><i></i><b></b><i></i></div>
     <div class="dt"><div class="dv" id="dv"></div><div class="vl">ಇಂದು ಮಾತ್ರ ಮಾನ್ಯ · Valid today only</div></div>
@@ -358,7 +356,7 @@ tr.classList.toggle('on',vis&&h>v+20);if(!(vis&&h>v+20))return;
 const T=tr.clientHeight,H=Math.max(30,T*v/h);th.style.height=H+'px';th.style.top=(scrollY/(h-v))*(T-H)+'px'}
 addEventListener('scroll',sb,{passive:true});addEventListener('resize',sb);setTimeout(sb,400);
 const Q=[
-{k:'dig',e:'Do you struggle with poor sleep, acne or unwanted weight gain?',n:'ನಿಮಗೆ ಸರಿಯಾಗಿ ನಿದ್ದೆ ಬರದಿರೋದು, ಮೊಡವೆ ಅಥವಾ ಬೇಡದ ತೂಕ ಹೆಚ್ಚಾಗೋ ಸಮಸ್ಯೆ ಇದ್ಯಾ?',o:[['Yes, more than one','ಹೌದು, ಒಂದಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆ',2],['Yes, just one','ಹೌದು, ಒಂದು ಇದೆ',1],['Not really','ಇಲ್ಲ',0]]},
+{k:'dig',e:'Do you struggle with poor sleep, acne or unwanted weight gain?',n:'ನಿಮಗೆ ಸರಿಯಾಗಿ ನಿದ್ದೆ ಬರದಿರೋದು, ಮೊಡವೆ ಅಥವಾ ಬೇಡದ ತೂಕ ಹೆಚ್ಚಾಗೋ ಸಮಸ್ಯೆ ಇದ್ಯಾ?',o:[['Yes,','ಹೌದು',1],['Not really','ಇಲ್ಲ',0]]},
 {k:'sug',e:'How often do you drink sugary sodas or soft drinks?',n:'ನೀವು ಎಷ್ಟು ಸಲ ಸೋಡಾ ಅಥವಾ ಕೋಲ್ಡ್ ಡ್ರಿಂಕ್ಸ್ ಕುಡೀತೀರ?',o:[['Daily','ಪ್ರತಿದಿನ',2],['A few times a week','ವಾರಕ್ಕೆ ಕೆಲವು ಸಲ',1],['Rarely or never','ಅಪರೂಪ ಅಥವಾ ಕುಡಿಯೋದೇ ಇಲ್ಲ',0]]},
 {k:'goal',e:'What are you hoping to improve?',n:'ನೀವು ಏನನ್ನ ಸುಧಾರಿಸ್ಕೋಬೇಕು ಅಂತಿದ್ದೀರ?',o:[['Gut health & immunity','ಹೊಟ್ಟೆ ಆರೋಗ್ಯ ಮತ್ತು ಇಮ್ಯೂನಿಟಿ','gut'],['Energy & focus','ಎನರ್ಜಿ ಮತ್ತು ಫೋಕಸ್','en'],['Just exploring tasty drinks','ಸುಮ್ನೆ ರುಚಿ ನೋಡೋಕೆ','taste']]},
 {k:'tang',e:'Do you enjoy fizzy, tangy flavours like kombucha or buttermilk?',n:'ಕಾಂಬುಚಾ ಅಥವಾ ಮಜ್ಜಿಗೆ ತರ ಹುಳಿ, ಗುಳ್ಳೆ ರುಚಿ ಇಷ್ಟನಾ?',o:[['Love it','ತುಂಬಾ ಇಷ್ಟ',2],["It's okay",'ಪರವಾಗಿಲ್ಲ',1],['Not really','ಅಷ್ಟಾಗಿ ಇಷ್ಟ ಇಲ್ಲ',0]]},
